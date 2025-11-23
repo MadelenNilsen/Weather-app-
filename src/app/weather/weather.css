@@ -1,0 +1,16 @@
+.card {
+  border: none;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.05);
+}
+
+.btn-primary {
+  background-color: #4a8bdc;
+  border-color: #4a8bdc;
+}
+.btn-primary:hover {
+  background-color: #3a7ac7;
+  border-color: #3a7ac7;
+}
